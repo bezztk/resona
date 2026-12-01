@@ -15,15 +15,11 @@
         <RootNamespace>Resona</RootNamespace>
         <Product>Resona</Product>
         <Title>Resona</Title>
-        <Version>1.7.1</Version>
+        <Version>1.7.2</Version>
     </PropertyGroup>
 
     <ItemGroup>
         <AvaloniaResource Include="Assets\**"/>
-        <AvaloniaResource Include="..\..\models\Essentia\DiscogsMAEST\discogs-maest-30s-pw-519l-2.json"
-                         Link="Assets\Models\discogs-maest-30s-pw-519l-2.json"/>
-        <AvaloniaResource Include="..\..\models\Essentia\DiscogsMAEST\maest-genre-metadata.json"
-                         Link="Assets\Models\maest-genre-metadata.json"/>
     </ItemGroup>
 
     <ItemGroup>

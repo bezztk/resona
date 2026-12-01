@@ -534,27 +534,6 @@
                                 <Border Classes="settings-row">
                                     <Grid ColumnDefinitions="210,*" ColumnSpacing="24">
                                         <StackPanel Spacing="3">
-                                            <TextBlock Text="Obsidian music library" Classes="settings-row-title"/>
-                                        </StackPanel>
-                                        <StackPanel Grid.Column="1" Spacing="8">
-                                            <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
-                                                <TextBox x:Name="ObsidianVaultPathBox" Classes="settings-input general-field"
-                                                         IsReadOnly="True" Watermark="Choose vault folder"/>
-                                                <Button Grid.Column="1" Classes="settings-action" Content="Choose vault"
-                                                        Click="OnChooseObsidianVaultClicked"/>
-                                                <Button x:Name="ExportObsidianLibraryButton" Grid.Column="2"
-                                                        Classes="settings-action" Content="Export now"
-                                                        Click="OnExportObsidianLibraryClicked"/>
-                                            </Grid>
-                                            <TextBlock x:Name="ObsidianExportStatusText" IsVisible="False"
-                                                       FontSize="10.5" TextWrapping="Wrap"/>
-                                        </StackPanel>
-                                    </Grid>
-                                </Border>
-                                <Rectangle Height="1" Fill="{DynamicResource Theme.Brush.Divider}" Margin="16,0"/>
-                                <Border Classes="settings-row">
-                                    <Grid ColumnDefinitions="210,*" ColumnSpacing="24">
-                                        <StackPanel Spacing="3">
                                             <TextBlock Text="Analysis server" Classes="settings-row-title"/>
                                         </StackPanel>
                                         <StackPanel Grid.Column="1" Spacing="8">

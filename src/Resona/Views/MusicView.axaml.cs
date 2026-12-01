@@ -324,24 +324,6 @@ public partial class MusicView : UserControl
         SettingsOverlay.PreferredGenresChanged += RefreshPreferredGenrePresentation;
         SettingsOverlay.ReferencePreviewRequested += StartTrackPreview;
         SettingsOverlay.ReferencePreviewClosed += StopTrackPreview;
-        _ = ExportObsidianLibraryOnStartupAsync();
-    }
-
-    private async Task ExportObsidianLibraryOnStartupAsync()
-    {
-        var vaultPath = AppSettingsStore.Load().ObsidianVaultPath;
-        if (string.IsNullOrWhiteSpace(vaultPath))
-            return;
-
-        try
-        {
-            await Task.Run(() => ObsidianMusicExportService.ExportAsync(vaultPath));
-        }
-        catch (Exception exception)
-        {
-            WorkflowLog.Error("obsidian-export", "Automatic Obsidian export failed.", exception);
-            Dispatcher.UIThread.Post(() => ShowToast($"Obsidian export failed: {exception.Message}"));
-        }
     }
 
     private void UpdateEditorBounds()
